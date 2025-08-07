@@ -9,7 +9,7 @@ sources:
           - name: o_orderkey
             tests:
               - unique
-              - not_numm
+              - not_null
       - name: lineitem
         columns:
           - name: l_orderkey
